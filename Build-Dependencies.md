@@ -1,1 +1,2 @@
-sudo apt install sqlite lbsqlite-dev libncurses-dev
+sudo apt install sqlite lbsqlite-dev libncurses-dev \
+                 build-essential libgtk-3-dev
